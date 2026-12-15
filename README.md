@@ -20,13 +20,13 @@ The internship focuses on developing practical skills in Data Science, Python pr
 
 ## Projects
 
-| **Project No.** | **Project Name** | **Status** |
-|---|---|---|
-| 01 | Exploratory Data Analysis (EDA) on Titanic | Completed |
-| 02 | Data Visualization with Matplotlib & Seaborn | Completed |
-| 03 | Coming Soon | Pending |
-| 04 | Coming Soon | Pending |
-| 05 | Coming Soon | Pending |
+| **Project No.** | **Project Name**                             | **Status** |
+| --------------- | -------------------------------------------- | ---------- |
+| 01              | Exploratory Data Analysis (EDA) on Titanic   | Completed  |
+| 02              | Data Visualization with Matplotlib & Seaborn | Completed  |
+| 03              | Customer Churn / Sales Trend Analysis        | Completed  |
+| 04              | Coming Soon                                  | Pending    |
+| 05              | Coming Soon                                  | Pending    |
 
 ## Repository Structure
 
