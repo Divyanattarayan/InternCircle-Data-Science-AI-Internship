@@ -1,9 +1,14 @@
 import streamlit as st
 import pandas as pd
-import joblib
 
 # Load the trained machine learning model
-model = joblib.load('model.joblib')
+import os
+import joblib
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, "model.joblib")
+
+model = joblib.load(MODEL_PATH)
 
 # Page configuration
 st.set_page_config(
