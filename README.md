@@ -25,8 +25,8 @@ The internship focuses on developing practical skills in Data Science, Python pr
 | 01              | Exploratory Data Analysis (EDA) on Titanic   | Completed  |
 | 02              | Data Visualization with Matplotlib & Seaborn | Completed  |
 | 03              | Customer Churn / Sales Trend Analysis        | Completed  |
-| 04              | First machine learning classifier            | Completed |
-| 05              | Coming Soon                                  | Pending    |
+| 04              | First machine learning classifier            | Completed  |
+| 05              | Sreamlit interactive machine learning web app| Completed  |
 
 ## Repository Structure
 
